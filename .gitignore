@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated data (auto-created at runtime)
+data/records.json
+data/map.html
+
+# Temp/log files
+mdpdf.log
+*.log
+*.tmp
+report_tmp.html
+
+# Report build artifacts
+report_styled.html
+report_tmp.html
+
+# Preview file (not needed)
+assets/preview_map.html
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude config (local only)
+.claude/
+
+# Reference repo
+reference/
